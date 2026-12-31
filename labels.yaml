@@ -48,3 +48,6 @@ labels:
   - name: epic
     color: 8B5CF6
     description: A large body of work that can be broken down into smaller sub-issues
+  - name: deferred
+    color: BFD4F2
+    description: Acknowledged but not in scope for current triage cycle - revisit later
