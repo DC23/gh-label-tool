@@ -23,10 +23,10 @@ labels:
     description: This doesn't seem right
   - name: question
     color: d876e3
-    description: Further information is requested
+    description: 'Parked in needs-triage: needs a grilling session'
   - name: wontfix
     color: ffffff
-    description: This will not be worked on
+    description: Will not be actioned
   - name: research & development
     color: 00884F
     description: Exploratory R&D to help figure things out
@@ -50,4 +50,4 @@ labels:
     description: A large body of work that can be broken down into smaller sub-issues
   - name: deferred
     color: BFD4F2
-    description: Acknowledged but not in scope for current triage cycle - revisit later
+    description: Acknowledged, but ignored for now: revisit later
